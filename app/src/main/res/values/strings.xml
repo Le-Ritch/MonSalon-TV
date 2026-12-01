@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mon Salon</string>
+    <string name="a11y_desc">Affiche Mon Salon à la place de l\'accueil Google TV (sans publicités) quand tu appuies sur le bouton Accueil.</string>
+</resources>
